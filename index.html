@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html class="no-js" lang="">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <title>Bloomhobbs Advisory - Strategic Consulting for Virtual Brand Development</title>
+    <meta name="description" content="BloomHobbs Advisory is a consulting-led digital firm helping businesses conceptualize, build, and scale high-performing virtual brands. Strategic consulting for digital transformation." />
+    <meta name="keywords" content="virtual brand advisory, digital consulting, web design, brand strategy, digital growth" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, user-scalable=yes" />
+    <meta name="theme-color" content="#0066cc" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <!-- Place favicon.ico in the root directory -->
+    <link rel="icon" type="image/png" href="assets/img/logo/BloomHobbs Advisory Logo.png" />
+    <link rel="apple-touch-icon" href="assets/img/logo/BloomHobbs Advisory Logo.png" />
+
+    <!-- ========================= CSS here ========================= -->
+    <link rel="stylesheet" href="assets/css/bootstrap-5.0.0-beta1.min.css" />
+    <link rel="stylesheet" href="assets/css/LineIcons.2.0.css"/>
+    <link rel="stylesheet" href="assets/css/tiny-slider.css"/>
+    <link rel="stylesheet" href="assets/css/animate.css"/>
+    <link rel="stylesheet" href="assets/css/lindy-uikit.css"/>
+    <link rel="stylesheet" href="assets/css/modern-responsive.css"/>
+
+    <!-- Coming Soon styling for app download buttons -->
+    <style>
+      :root {
+        --primary-color: #0066cc;
+        --secondary-color: #EBF4FF;
+        --text-dark: #585978;
+        --text-light: #ffffff;
+        --border-radius: 8px;
+      }
+
+      /* Modern responsive improvements */
+      * {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        overflow-x: hidden;
+        font-family: "Heebo", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        -webkit-text-size-adjust: 100%;
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      /* Enhanced button styles for modern look */
+      .button {
+        border-radius: var(--border-radius);
+        transition: all 0.3s ease;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+      }
+
+      .button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 24px rgba(0, 102, 204, 0.3);
+      }
+
+      /* Improved feature cards */
+      .single-feature {
+        border-radius: 12px;
+        transition: all 0.3s ease;
+        padding: 30px 20px;
+      }
+
+      .single-feature:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+      }
+
+      /* Modern form styles */
+      .form-input {
+        border-radius: 8px;
+        border: 1px solid #e5e5e5;
+        padding: 12px 16px;
+        font-size: 16px;
+        transition: all 0.3s ease;
+      }
+
+      .form-input:focus {
+        border-color: var(--primary-color);
+        box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.1);
+        outline: none;
+      }
+
+      textarea.form-input {
+        resize: vertical;
+        min-height: 120px;
+      }
+
+      /* Better spacing on small devices */
+      @media (max-width: 576px) {
+        :root {
+          --font-size-base: 15px;
+        }
+
+        .container {
+          padding: 0 16px;
+        }
+
+        h1, h2, h3 {
+          line-height: 1.4;
+        }
+
+        h2 {
+          font-size: 28px;
+        }
+
+        h3 {
+          font-size: 22px;
+        }
+
+        h5 {
+          font-size: 18px;
+        }
+
+        .mb-30 {
+          margin-bottom: 20px !important;
+        }
+
+        .mb-60 {
+          margin-bottom: 30px !important;
+        }
+
+        .button {
+          width: 100%;
+          padding: 12px 20px;
+        }
+
+        section {
+          padding: 40px 0;
+        }
+
+        .hero-section {
+          padding: 60px 0;
+        }
+
+        .single-feature {
+          padding: 20px 15px;
+          margin-bottom: 20px;
+        }
+
+        .single-step {
+          margin-bottom: 25px;
+        }
+      }
+
+      /* Tablet improvements */
+      @media (min-width: 577px) and (max-width: 1024px) {
+        .container {
+          padding: 0 30px;
+        }
+
+        .single-feature {
+          margin-bottom: 25px;
+        }
+      }
+
+      /* Desktop optimizations */
+      @media (min-width: 1025px) {
+        .container {
+          max-width: 1200px;
+        }
+      }
+
+      .coming-soon-app li a {
+        position: relative;
+        opacity: 0.65;
+        cursor: not-allowed;
+        pointer-events: none;
+        text-decoration: none;
+        display: block;
+        border-radius: var(--border-radius);
+      }
+
+      .coming-soon-app li a:hover {
+        opacity: 0.65;
+      }
+
+      .soon-badge {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%) rotate(-12deg);
+        background: rgba(0, 0, 0, 0.75);
+        color: #fff;
+        font-size: 0.95rem;
+        font-weight: bold;
+        padding: 6px 14px;
+        border-radius: 6px;
+        white-space: nowrap;
+        pointer-events: none;
+        z-index: 2;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+      }
+
+      @media (max-width: 767px) {
+        .soon-badge {
+          font-size: 0.85rem;
+          padding: 5px 10px;
+        }
+      }
+
+      .client-logo img {
+        filter: grayscale(100%);
+        transition: filter 0.3s ease;
+        max-width: 100px;
+      }
+
+      .client-logo:hover img {
+        filter: grayscale(0%);
+      }
+
+      /* Touch-friendly links and buttons */
+      @media (hover: none) {
+        a, button {
+          min-height: 44px;
+          min-width: 44px;
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+        }
+      }
+
+      /* Improved navbar for mobile */
+      .navbar-toggler {
+        border: none;
+        padding: 0;
+      }
+
+      .navbar-toggler:focus {
+        box-shadow: none;
+        outline: 2px solid var(--primary-color);
+      }
+
+      /* Loading animation improvement */
+      .preloader {
+        background: rgba(255, 255, 255, 0.95);
+      }
+
+      /* Print styles */
+      @media print {
+        .preloader, .navbar-toggler, .scroll-top {
+          display: none !important;
+        }
+      }
+
+      /* Position scroll-top on right side */
+      .scroll-top {
+        right: 20px !important;
+        left: auto !important;
+      }
+    </style>
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+    var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+    Tawk_API.onWidgetLoad = function(){
+      // Reposition widget to left side
+      setTimeout(function(){
+        var tawkWidget = document.querySelector('[src*="tawk.to"]');
+        if(tawkWidget && tawkWidget.parentElement) {
+          tawkWidget.parentElement.style.right = 'auto';
+          tawkWidget.parentElement.style.left = '20px';
+        }
+      }, 500);
+    };
+    (function(){
+    var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+    s1.async=true;
+    s1.src='https://embed.tawk.to/699438bf3a5ba51c3b88e1f5/1jhlfrbil';
+    s1.charset='UTF-8';
+    s1.setAttribute('crossorigin','*');
+    s0.parentNode.insertBefore(s1,s0);
+    })();
+    </script>
+    <!--End of Tawk.to Script-->
+  </head>
+  <body>
+    <!--[if lte IE 9]>
+      <p class="browserupgrade">
+        You are using an <strong>outdated</strong> browser. Please
+        <a href="https://browsehappy.com/">upgrade your browser</a> to improve
+        your experience and security.
+      </p>
+    <![endif]-->
+
+    <!-- ========================= preloader start ========================= -->
+    <div class="preloader">
+      <div class="loader">
+        <div class="spinner">
+          <div class="spinner-container">
+            <div class="spinner-rotator">
+              <div class="spinner-left">
+                <div class="spinner-circle"></div>
+              </div>
+              <div class="spinner-right">
+                <div class="spinner-circle"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ========================= preloader end ========================= -->
+
+    <!-- ========================= hero-section-wrapper-5 start ========================= -->
+    <section id="home" class="hero-section-wrapper-5">
+
+      <!-- ========================= header-6 start ========================= -->
+      <header class="header header-6">
+        <div class="navbar-area">
+          <div class="container">
+            <div class="row align-items-center">
+              <div class="col-lg-12">
+                <nav class="navbar navbar-expand-lg">
+                  <a class="navbar-brand" href="index.html">
+                    <img src="assets/img/logo/BloomHobbs Advisory Logo.png" alt="Logo" />
+                  </a>
+                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent6" aria-controls="navbarSupportedContent6" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="toggler-icon"></span>
+                    <span class="toggler-icon"></span>
+                    <span class="toggler-icon"></span>
+                  </button>
+  
+                  <div class="collapse navbar-collapse sub-menu-bar" id="navbarSupportedContent6">
+                    <ul id="nav6" class="navbar-nav ms-auto">
+                      <li class="nav-item">
+                        <a class="page-scroll active" href="#home">Home</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="page-scroll" href="#feature">Services</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="page-scroll" href="#about">About</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="page-scroll" href="#how-we-work">How We Work</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="page-scroll" href="#pricing">Pricing</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="page-scroll" href="#contact">Contact</a>
+                      </li>
+                    </ul>
+                  </div>
+                </nav>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+      <!-- ========================= header-6 end ========================= -->
+
+      <!-- ========================= hero-5 start ========================= -->
+      <div class="hero-section hero-style-5 img-bg">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-6">
+              <div class="hero-content-wrapper">
+                <h2 class="mb-30 wow fadeInUp" data-wow-delay=".2s">BloomHobbs Advisory</h2>
+                <p class="mb-30 wow fadeInUp" data-wow-delay=".4s">Strategic Consulting for Virtual Brand Development</p>
+                <a href="#contact" class="button button-lg radius-50 wow fadeInUp" data-wow-delay=".6s">Get Started <i class="lni lni-chevron-right"></i> </a>
+              </div>
+            </div>
+            <div class="col-lg-6 align-self-center align-self-lg-end">
+              <div class="hero-image wow fadeInUp text-center" data-wow-delay=".5s">
+                <img src="assets/img/hero/hero-5/hero-img-black-removebg-preview.png" alt="BloomHobbs Advisory - Strategic Consulting" class="img-fluid" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- ========================= hero-5 end ========================= -->
+
+    </section>
+    <!-- ========================= hero-section-wrapper-5 end ========================= -->
+
+    <!-- ========================= feature style-5 start ========================= -->
+    <section id="feature" class="feature-section feature-style-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-xxl-5 col-xl-5 col-lg-7 col-md-8">
+            <div class="section-title text-center mb-60">
+              <h3 class="mb-15 wow fadeInUp" data-wow-delay=".2s">Specializing In</h3>
+              <p class="wow fadeInUp" data-wow-delay=".4s">Strategic Consulting for Virtual Brand Development!</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-4 col-md-6">
+            <div class="single-feature wow fadeInUp" data-wow-delay=".2s">
+              <div class="icon">
+                <i class="lni lni-vector"></i>
+                <svg width="110" height="72" viewBox="0 0 110 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M110 54.7589C110 85.0014 85.3757 66.2583 55 66.2583C24.6243 66.2583 0 85.0014 0 54.7589C0 24.5164 24.6243 0 55 0C85.3757 0 110 24.5164 110 54.7589Z" fill="#EBF4FF"/>
+                </svg>                  
+              </div>
+              <div class="content">
+                <h5>Virtual Brand Strategy & Advisory</h5>
+                <p>• Brand positioning and digital identity<br>• Market and competitor analysis<br>• Digital growth roadmaps</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="single-feature wow fadeInUp" data-wow-delay=".4s">
+              <div class="icon">
+                <i class="lni lni-pallet"></i>
+                <svg width="110" height="72" viewBox="0 0 110 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M110 54.7589C110 85.0014 85.3757 66.2583 55 66.2583C24.6243 66.2583 0 85.0014 0 54.7589C0 24.5164 24.6243 0 55 0C85.3757 0 110 24.5164 110 54.7589Z" fill="#EBF4FF"/>
+                </svg> 
+              </div>
+              <div class="content">
+                <h5>Digital Presence Development</h5>
+                <p>• Websites and landing pages<br>• Web and mobile applications<br>• Business software systems</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="single-feature wow fadeInUp" data-wow-delay=".6s">
+              <div class="icon">
+                <i class="lni lni-stats-up"></i>
+                <svg width="110" height="72" viewBox="0 0 110 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M110 54.7589C110 85.0014 85.3757 66.2583 55 66.2583C24.6243 66.2583 0 85.0014 0 54.7589C0 24.5164 24.6243 0 55 0C85.3757 0 110 24.5164 110 54.7589Z" fill="#EBF4FF"/>
+                </svg> 
+              </div>
+              <div class="content">
+                <h5>Digital Growth & Visibility</h5>
+                <p>• Social media strategy and management<br>• SEO and online visibility<br>• Analytics and performance optimization</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="single-feature wow fadeInUp" data-wow-delay=".2s">
+              <div class="icon">
+                <i class="lni lni-code-alt"></i>
+                <svg width="110" height="72" viewBox="0 0 110 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M110 54.7589C110 85.0014 85.3757 66.2583 55 66.2583C24.6243 66.2583 0 85.0014 0 54.7589C0 24.5164 24.6243 0 55 0C85.3757 0 110 24.5164 110 54.7589Z" fill="#EBF4FF"/>
+                </svg> 
+              </div>
+              <div class="content">
+                <h5>Web Design</h5>
+                <p>• User interface (UI) design<br>• User experience (UX) design<br>• Responsive and mobile-first design</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="single-feature wow fadeInUp" data-wow-delay=".4s">
+              <div class="icon">
+                <i class="lni lni-lock"></i>
+                <svg width="110" height="72" viewBox="0 0 110 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M110 54.7589C110 85.0014 85.3757 66.2583 55 66.2583C24.6243 66.2583 0 85.0014 0 54.7589C0 24.5164 24.6243 0 55 0C85.3757 0 110 24.5164 110 54.7589Z" fill="#EBF4FF"/>
+                </svg> 
+              </div>
+              <div class="content">
+                <h5>SaaS, Automation & Systems Advisory</h5>
+                <p>• Workflow automation<br>• CRM and SaaS implementation<br>• Business process digitization</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="single-feature wow fadeInUp" data-wow-delay=".6s">
+              <div class="icon">
+                <i class="lni lni-code"></i>
+                <svg width="110" height="72" viewBox="0 0 110 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M110 54.7589C110 85.0014 85.3757 66.2583 55 66.2583C24.6243 66.2583 0 85.0014 0 54.7589C0 24.5164 24.6243 0 55 0C85.3757 0 110 24.5164 110 54.7589Z" fill="#EBF4FF"/>
+                </svg> 
+              </div>
+              <div class="content">
+                <h5>Security & Compliance</h5>
+                <p>• Data encryption and protection<br>• Regulatory compliance<br>• Risk assessment and mitigation</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========================= feature style-5 end ========================= -->
+
+    <!-- ========================= about style-4 start ========================= -->
+    <section id="about" class="about-section about-style-4">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-xl-5 col-lg-6">
+            <div class="about-content-wrapper">
+              <div class="section-title mb-30">
+                <h3 class="mb-25 wow fadeInUp" data-wow-delay=".2s">The future of designing starts here</h3>
+                <p class="wow fadeInUp" data-wow-delay=".3s">BloomHobbs Advisory was established to bridge the gap between business strategy and digital execution.</p>
+              </div>
+              <ul>
+                <li class="wow fadeInUp" data-wow-delay=".35s">
+                  <i class="lni lni-checkmark-circle"></i>
+                  We operate as a consulting-first partner, guiding decision-making, designing systems, and overseeing execution to deliver long-term value.
+                </li>
+                <li class="wow fadeInUp" data-wow-delay=".4s">
+                  <i class="lni lni-checkmark-circle"></i>
+                  Our approach emphasizes strategy before execution, systems thinking, and long-term partnerships.
+                </li>
+                <li class="wow fadeInUp" data-wow-delay=".45s">
+                  <i class="lni lni-checkmark-circle"></i>
+                  BloomHobbs Advisory is a consulting-led digital firm helping businesses in the United States and globally conceptualize, build, and scale high-performing virtual brands.
+                </li>
+              </ul>
+              <a href="#contact" class="button button-lg radius-10 wow fadeInUp" data-wow-delay=".5s">Learn More</a>
+            </div>
+          </div>
+          <div class="col-xl-7 col-lg-6">
+            <div class="about-image text-center text-lg-end wow fadeInUp" data-wow-delay=".5s">
+              <img src="assets/img/about/about-4/about-img-black-removebg-preview.png" alt="BloomHobbs Advisory Team" class="img-fluid" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========================= about style-4 end ========================= -->
+
+    <!-- ========================= how-we-work start ========================= -->
+    <section id="how-we-work" class="how-we-work-section how-we-work-style-1">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-xxl-5 col-xl-5 col-lg-7 col-md-8">
+            <div class="section-title text-center mb-60">
+              <h3 class="mb-15 wow fadeInUp" data-wow-delay=".2s">HOW WE WORK</h3>
+              <p class="wow fadeInUp" data-wow-delay=".4s">Our proven process to deliver exceptional results for your business.</p>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-3 col-md-6">
+            <div class="single-step wow fadeInUp" data-wow-delay=".2s">
+              <div class="number">1</div>
+              <h5>Discovery & Diagnosis</h5>
+              <p>We conduct a rigorous, data-driven assessment of your business to uncover structural gaps, performance constraints, and growth opportunities across strategy, operations, and execution.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="single-step wow fadeInUp" data-wow-delay=".4s">
+              <div class="number">2</div>
+              <h5>Strategy & Blueprint</h5>
+              <p>Based on our findings, we develop a clear, actionable blueprint that defines strategic priorities, operating models, and execution pathways aligned with your business objectives.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="single-step wow fadeInUp" data-wow-delay=".6s">
+              <div class="number">3</div>
+              <h5>Execution & Oversight</h5>
+              <p>We lead and oversee execution to ensure strategic initiatives are implemented with precision, accountability, and discipline—driving measurable outcomes at every stage.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="single-step wow fadeInUp" data-wow-delay=".8s">
+              <div class="number">4</div>
+              <h5>Optimization & Scaling</h5>
+              <p>We continuously optimize performance, refine systems, and scale proven initiatives to support sustainable growth, operational excellence, and long-term value creation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========================= how-we-work end ========================= -->
+
+    <!-- ========================= pricing style-4 start ========================= -->
+    <section id="pricing" class="pricing-section pricing-style-4 bg-light">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-xl-5 col-lg-6">
+            <div class="section-title mb-60">
+              <h3 class="mb-15 wow fadeInUp" data-wow-delay=".2s">Pricing Plan</h3>
+              <p class="wow fadeInUp" data-wow-delay=".4s">Explore our tailored pricing plans crafted to meet the diverse needs of businesses seeking strategic consulting and digital solutions. From basic web design to comprehensive development services, we provide transparent and competitive pricing to help you achieve your goals.</p>
+            </div>
+          </div>
+          <div class="col-xl-7 col-lg-6">
+            <div class="pricing-active-wrapper wow fadeInUp" data-wow-delay=".4s">
+              <div class="pricing-active">
+                <div class="single-pricing-wrapper">
+                  <div class="single-pricing">
+                    <h6>Visual Identity</h6>
+                    <h4>Web Design</h4>
+                    <h3>Custom</h3>
+                    <ul>
+                      <li>Custom UI/UX Design</li>
+                      <li>Responsive Mobile Layouts</li>
+                      <li>Brand Identity Integration</li>
+                      <li>User Journey Mapping</li>
+                    </ul>
+                    <a href="#contact" class="button radius-30">Get Started</a>
+                  </div>
+                </div>
+                <div class="single-pricing-wrapper">
+                  <div class="single-pricing">
+                    <h6>Technical Build</h6>
+                    <h4>Web Development</h4>
+                    <h3>Custom</h3>
+                    <ul>
+                      <li>Clean, Semantic Coding</li>
+                      <li>CMS Integration</li>
+                      <li>Speed & Performance Optimization</li>
+                      <li>Cross-Browser Compatibility</li>
+                    </ul>
+                    <a href="#contact" class="button radius-30">Get Started</a>
+                  </div>
+                </div>
+                <div class="single-pricing-wrapper">
+                  <div class="single-pricing">
+                    <h6>Growth Strategy</h6>
+                    <h4>Digital Growth & Visibility</h4>
+                    <h3>Custom</h3>
+                    <ul>
+                      <li>SEO Audit & Strategy</li>
+                      <li>Content Marketing Planning</li>
+                      <li>Social Media Integration</li>
+                      <li>Performance Analytics</li>
+                    </ul>
+                    <a href="#contact" class="button radius-30">Get Started</a>
+                  </div>
+                </div>
+                <div class="single-pricing-wrapper">
+                  <div class="single-pricing">
+                    <h6>SaaS & Automation</h6>
+                    <h4>Design & Develop</h4>
+                    <h3>Custom</h3>
+                    <ul>
+                      <li>End-to-End Product Build</li>
+                      <li>Custom Web Applications</li>
+                      <li>Workflow Automation</li>
+                      <li>Scalable Cloud Architecture</li>
+                    </ul>
+                    <a href="#contact" class="button radius-30">Get Started</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========================= pricing style-4 end ========================= -->
+
+    <!-- ========================= contact-style-3 start ========================= -->
+    <section id="contact" class="contact-section contact-style-3">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-xxl-5 col-xl-5 col-lg-7 col-md-10">
+            <div class="section-title text-center mb-50">
+              <h3 class="mb-15">Get in touch</h3>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-8">
+            <div class="contact-form-wrapper">
+              <form id="contactForm" action="https://formsubmit.co/info@bloomhobbs.com" method="POST">
+                <div class="row">
+                  <div class="col-md-6">
+                    <div class="single-input">
+                      <input type="text" id="name" name="name" class="form-input" placeholder="Name" required>
+                      <i class="lni lni-user"></i>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="single-input">
+                      <input type="email" id="email" name="email" class="form-input" placeholder="Email" required>
+                      <i class="lni lni-envelope"></i>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="single-input">
+                      <input type="text" id="number" name="number" class="form-input" placeholder="Number">
+                      <i class="lni lni-phone"></i>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="single-input">
+                      <input type="text" id="subject" name="subject" class="form-input" placeholder="Subject">
+                      <i class="lni lni-text-format"></i>
+                    </div>
+                  </div>
+                  <div class="col-md-12">
+                    <div class="single-input">
+                      <textarea name="message" id="message" class="form-input" placeholder="Message" rows="6" required></textarea>
+                      <i class="lni lni-comments-alt"></i>
+                    </div>
+                  </div>
+                  <div class="col-md-12">
+                    <div class="form-button">
+                      <button type="submit" class="button"> <i class="lni lni-telegram-original"></i> Submit</button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Hidden fields for better email handling -->
+                <input type="hidden" name="_subject" value="New Contact Message from Bloom Hobbs Website">
+                <input type="hidden" name="_replyto" value="email">
+                <input type="hidden" name="_next" value="https://bloomhobbs.com/">
+                <input type="hidden" name="_captcha" value="false">
+              </form>
+
+              <!-- Success Popup Modal -->
+              <div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                  <div class="modal-content">
+                    <div class="modal-header border-0">
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body text-center">
+                      <div class="mb-3">
+                        <i class="lni lni-checkmark-circle" style="font-size: 64px; color: #28a745;"></i>
+                      </div>
+                      <h5 class="modal-title mb-2" id="successModalLabel">Message Sent Successfully!</h5>
+                      <p class="text-muted">Thank you for reaching out. We'll get back to you as soon as possible.</p>
+                    </div>
+                    <div class="modal-footer border-0 justify-content-center">
+                      <button type="button" class="button radius-30" data-bs-dismiss="modal">Close</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="left-wrapper">
+              <div class="row">
+                <div class="col-lg-12 col-md-6">
+                  <div class="single-item">
+                    <div class="icon">
+                      <i class="lni lni-map-marker"></i>
+                    </div>
+                    <div class="text">
+                      <p>United States (Remote Operations)</p>
+                    
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-12 col-md-6">
+                  <div class="single-item">
+                    <div class="icon">
+                      <i class="lni lni-envelope"></i>
+                    </div>
+                    <div class="text">
+                      <p><a href="mailto:info@bloomhobbs.com" style="color: inherit; text-decoration: none;">info@bloomhobbs.com</a></p>
+                      <p><a href="mailto:contact@bloomhobbs.com" style="color: inherit; text-decoration: none;">contact@bloomhobbs.com</a></p>
+                    </div>
+                  </div>
+                </div>
+                
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========================= contact-style-3 end ========================= -->
+
+    <!-- ========================= clients-logo start ========================= -->
+    <section class="clients-logo-section pt-100 pb-100">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="client-logo-carousel wow fadeInUp" data-wow-delay=".2s">
+              <div class="client-logo">
+                <img src="assets/img/clients/7.jpeg" alt="Client Logo" class="img-fluid" loading="lazy">
+              </div>
+              <div class="client-logo">
+                <img src="assets/img/clients/8.jpeg" alt="Client Logo" class="img-fluid" loading="lazy">
+              </div>
+              <div class="client-logo">
+                <img src="assets/img/clients/2.jpeg" alt="Client Logo" class="img-fluid" loading="lazy">
+              </div>
+              <div class="client-logo">
+                <img src="assets/img/clients/3.jpeg" alt="Client Logo" class="img-fluid" loading="lazy">
+              </div>
+              <div class="client-logo">
+                <img src="assets/img/clients/6.jpeg" alt="Client Logo" class="img-fluid" loading="lazy">
+              </div>
+              <div class="client-logo">
+                <img src="assets/img/clients/5.jpeg" alt="Client Logo" class="img-fluid" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  
+    <!-- ========================= clients-logo end ========================= -->
+
+    <!-- ========================= footer style-4 start ========================= -->
+    <footer class="footer footer-style-4">
+      <div class="container">
+        <div class="widget-wrapper">
+          <div class="row">
+            <div class="col-xl-3 col-lg-4 col-md-6">
+              <div class="footer-widget wow fadeInUp" data-wow-delay=".2s">
+                <div class="logo">
+                  <a href="#home"> <img src="assets/img/logo/BloomHobbs Advisory Logo.png" alt="BloomHobbs Advisory Logo" width="150" class="img-fluid"> </a>
+                </div>
+                <p class="desc">BloomHobbs Advisory is a consulting-led digital firm helping businesses in the United States and globally conceptualize, build, and scale high-performing virtual brands.</p>
+                <ul class="socials">
+                  
+                  <li> <a href="https://x.com/bloomhobbs28"> <i class="lni lni-twitter-filled"></i> </a> </li>
+                  
+                  <li> <a href="https://www.linkedin.com/company/bloomhobbs-advisory"> <i class="lni lni-linkedin-original"></i> </a> </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-xl-2 offset-xl-1 col-lg-2 col-md-6 col-sm-6">
+              <div class="footer-widget wow fadeInUp" data-wow-delay=".3s">
+                <h6>Quick Link</h6>
+                <ul class="links">
+                  <li> <a href="#home">Home</a> </li>
+                  <li> <a href="#about">About</a> </li>
+                  <li> <a href="#feature">Service</a> </li>
+                  <li> <a href="#contact">Contact</a> </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
+              <div class="footer-widget wow fadeInUp" data-wow-delay=".4s">
+                <h6>Services</h6>
+                <ul class="links">
+                  <li> <a href="#feature">Virtual Brand Strategy & Advisory</a> </li>
+                  <li> <a href="#feature">Digital Presence Development</a> </li>
+                  <li> <a href="#feature">Seo Optimization</a> </li>
+                  <li> <a href="#feature">Digital Growth & Visibility</a> </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-xl-3 col-lg-3 col-md-6">
+              <div class="footer-widget wow fadeInUp" data-wow-delay=".5s">
+                <h6>Download App (Coming Soon)</h6>
+                <ul class="download-app coming-soon-app">
+                  <li>
+                    <a href="#" class="disabled">
+                      <span class="icon"><i class="lni lni-apple"></i></span>
+                      <span class="text">Download on the <b>App Store</b> </span>
+                      <span class="soon-badge">Coming Soon</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#" class="disabled">
+                      <span class="icon"><i class="lni lni-play-store"></i></span>
+                      <span class="text">GET IT ON <b>Play Store</b> </span>
+                      <span class="soon-badge">Coming Soon</span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="copyright-wrapper wow fadeInUp" data-wow-delay=".2s">
+          <p>Design and Developed by <a href="https://bloomhobbs.com" rel="nofollow" target="_blank">BloomHobbs Advisory</a></p>
+        </div>
+      </div>
+    </footer>
+    <!-- ========================= footer style-4 end ========================= -->
+
+    <!-- ========================= scroll-top start ========================= -->
+    <a href="#" class="scroll-top"> <i class="lni lni-chevron-up"></i> </a>
+    <!-- ========================= scroll-top end ========================= -->
+
+    <!-- ========================= JS here ========================= -->
+    <script src="assets/js/bootstrap-5.0.0-beta1.min.js"></script>
+    <script src="assets/js/tiny-slider.js"></script>
+    <script src="assets/js/wow.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/modern-responsive.js"></script>
+
+    <!-- Contact Form Success Popup Script -->
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {
+        const contactForm = document.getElementById('contactForm');
+        if (contactForm) {
+          contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Show success modal
+            const successModal = new bootstrap.Modal(document.getElementById('successModal'));
+            successModal.show();
+            
+            // Submit the form after 2 seconds
+            setTimeout(() => {
+              contactForm.submit();
+            }, 2000);
+          });
+        }
+      });
+    </script>
+  </body>
+</html>
