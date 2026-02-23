@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html class="no-js" lang="">
   <head>
     <meta charset="utf-8" />
@@ -7,7 +7,7 @@
     <meta name="description" content="BloomHobbs Advisory is a consulting-led digital firm helping businesses conceptualize, build, and scale high-performing virtual brands. Strategic consulting for digital transformation." />
     <meta name="keywords" content="virtual brand advisory, digital consulting, web design, brand strategy, digital growth" />
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, user-scalable=yes" />
-    <meta name="theme-color" content="#0066cc" />
+    <meta name="theme-color" content="#F87000" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <!-- Place favicon.ico in the root directory -->
@@ -25,8 +25,8 @@
     <!-- Coming Soon styling for app download buttons -->
     <style>
       :root {
-        --primary-color: #0066cc;
-        --secondary-color: #EBF4FF;
+        --primary-color: #F87000;
+        --secondary-color: #FFF3E8;
         --text-dark: #585978;
         --text-light: #ffffff;
         --border-radius: 8px;
@@ -60,23 +60,103 @@
         transition: all 0.3s ease;
         font-weight: 600;
         letter-spacing: 0.5px;
+        min-height: 48px;
+        padding: 0 26px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        line-height: 1;
+        text-align: center;
+        vertical-align: middle;
       }
 
       .button:hover {
         transform: translateY(-2px);
-        box-shadow: 0 8px 24px rgba(0, 102, 204, 0.3);
+        box-shadow: 0 8px 24px rgba(248, 112, 0, 0.28);
       }
 
-      /* Improved feature cards */
-      .single-feature {
-        border-radius: 12px;
-        transition: all 0.3s ease;
-        padding: 30px 20px;
+      .button i {
+        line-height: 1;
       }
 
-      .single-feature:hover {
+      /* Consistent button alignment across sections */
+      .pricing-style-4 .single-pricing {
+        display: flex;
+        flex-direction: column;
+        min-height: 100%;
+      }
+
+      .pricing-style-4 .single-pricing ul {
+        flex: 1 1 auto;
+      }
+
+      .pricing-style-4 .single-pricing .button {
+        align-self: flex-start;
+        margin-top: auto;
+        min-width: 170px;
+      }
+
+      .form-button {
+        display: flex;
+        align-items: center;
+      }
+
+      
+      /* Feature style 5 refresh */
+      .feature-style-5 {
+        position: relative;
+        overflow: hidden;
+        background:
+          radial-gradient(circle at 10% 12%, rgba(248, 112, 0, 0.20), transparent 42%),
+          radial-gradient(circle at 88% 84%, rgba(255, 157, 66, 0.18), transparent 36%),
+          linear-gradient(135deg, #fff8f2 0%, #fff1e3 45%, #ffffff 100%);
+      }
+
+      .feature-style-5 .section-title h3 {
+        color: #6b2f00;
+        font-weight: 800;
+        letter-spacing: 0.4px;
+      }
+
+      .feature-style-5 .section-title p {
+        color: #6a4a32;
+        font-size: 17px;
+        line-height: 1.7;
+        max-width: 760px;
+        margin: 0 auto;
+      }
+
+      .feature-style-5 .single-feature {
+        background: rgba(255, 255, 255, 0.92);
+        border: 1px solid rgba(160, 76, 15, 0.16);
+        box-shadow: 0 10px 28px rgba(100, 46, 9, 0.10);
+        height: 100%;
+      }
+
+      .feature-style-5 .single-feature:hover {
         transform: translateY(-8px);
-        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+        box-shadow: 0 18px 36px rgba(100, 46, 9, 0.16);
+        border-color: rgba(248, 112, 0, 0.32);
+      }
+
+      .feature-style-5 .single-feature .icon i {
+        color: #F87000;
+      }
+
+      .feature-style-5 .single-feature .icon svg path {
+        fill: #ffe1cc;
+      }
+
+      .feature-style-5 .single-feature .content h5 {
+        color: #5a2800;
+        font-weight: 700;
+        margin-bottom: 16px;
+      }
+
+      .feature-style-5 .single-feature .content p {
+        color: #6a4a32;
+        line-height: 1.8;
       }
 
       /* Modern form styles */
@@ -90,7 +170,7 @@
 
       .form-input:focus {
         border-color: var(--primary-color);
-        box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.1);
+        box-shadow: 0 0 0 3px rgba(248, 112, 0, 0.14);
         outline: none;
       }
 
@@ -386,15 +466,14 @@
 
     </section>
     <!-- ========================= hero-section-wrapper-5 end ========================= -->
-
     <!-- ========================= feature style-5 start ========================= -->
     <section id="feature" class="feature-section feature-style-5">
       <div class="container">
         <div class="row justify-content-center">
-          <div class="col-xxl-5 col-xl-5 col-lg-7 col-md-8">
+          <div class="col-xxl-7 col-xl-8 col-lg-9 col-md-10">
             <div class="section-title text-center mb-60">
-              <h3 class="mb-15 wow fadeInUp" data-wow-delay=".2s">Specializing In</h3>
-              <p class="wow fadeInUp" data-wow-delay=".4s">Strategic Consulting for Virtual Brand Development!</p>
+              <h3 class="mb-15 wow fadeInUp" data-wow-delay=".2s">What We Specialize In</h3>
+              <p class="wow fadeInUp" data-wow-delay=".4s">We help businesses design, build, and scale strong virtual brands through strategic consulting and practical digital execution.</p>
             </div>
           </div>
         </div>
@@ -405,12 +484,12 @@
               <div class="icon">
                 <i class="lni lni-vector"></i>
                 <svg width="110" height="72" viewBox="0 0 110 72" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M110 54.7589C110 85.0014 85.3757 66.2583 55 66.2583C24.6243 66.2583 0 85.0014 0 54.7589C0 24.5164 24.6243 0 55 0C85.3757 0 110 24.5164 110 54.7589Z" fill="#EBF4FF"/>
-                </svg>                  
+                  <path d="M110 54.7589C110 85.0014 85.3757 66.2583 55 66.2583C24.6243 66.2583 0 85.0014 0 54.7589C0 24.5164 24.6243 0 55 0C85.3757 0 110 24.5164 110 54.7589Z" fill="#FFF3E8"/>
+                </svg>
               </div>
               <div class="content">
                 <h5>Virtual Brand Strategy & Advisory</h5>
-                <p>• Brand positioning and digital identity<br>• Market and competitor analysis<br>• Digital growth roadmaps</p>
+                <p>Brand positioning and digital identity<br>Market and competitor analysis<br>Digital growth roadmaps</p>
               </div>
             </div>
           </div>
@@ -419,12 +498,12 @@
               <div class="icon">
                 <i class="lni lni-pallet"></i>
                 <svg width="110" height="72" viewBox="0 0 110 72" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M110 54.7589C110 85.0014 85.3757 66.2583 55 66.2583C24.6243 66.2583 0 85.0014 0 54.7589C0 24.5164 24.6243 0 55 0C85.3757 0 110 24.5164 110 54.7589Z" fill="#EBF4FF"/>
-                </svg> 
+                  <path d="M110 54.7589C110 85.0014 85.3757 66.2583 55 66.2583C24.6243 66.2583 0 85.0014 0 54.7589C0 24.5164 24.6243 0 55 0C85.3757 0 110 24.5164 110 54.7589Z" fill="#FFF3E8"/>
+                </svg>
               </div>
               <div class="content">
                 <h5>Digital Presence Development</h5>
-                <p>• Websites and landing pages<br>• Web and mobile applications<br>• Business software systems</p>
+                <p>Websites and landing pages<br>Web and mobile applications<br>Business software systems</p>
               </div>
             </div>
           </div>
@@ -433,12 +512,12 @@
               <div class="icon">
                 <i class="lni lni-stats-up"></i>
                 <svg width="110" height="72" viewBox="0 0 110 72" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M110 54.7589C110 85.0014 85.3757 66.2583 55 66.2583C24.6243 66.2583 0 85.0014 0 54.7589C0 24.5164 24.6243 0 55 0C85.3757 0 110 24.5164 110 54.7589Z" fill="#EBF4FF"/>
-                </svg> 
+                  <path d="M110 54.7589C110 85.0014 85.3757 66.2583 55 66.2583C24.6243 66.2583 0 85.0014 0 54.7589C0 24.5164 24.6243 0 55 0C85.3757 0 110 24.5164 110 54.7589Z" fill="#FFF3E8"/>
+                </svg>
               </div>
               <div class="content">
                 <h5>Digital Growth & Visibility</h5>
-                <p>• Social media strategy and management<br>• SEO and online visibility<br>• Analytics and performance optimization</p>
+                <p>Social media strategy and management<br>SEO and online visibility<br>Analytics and performance optimization</p>
               </div>
             </div>
           </div>
@@ -447,12 +526,12 @@
               <div class="icon">
                 <i class="lni lni-code-alt"></i>
                 <svg width="110" height="72" viewBox="0 0 110 72" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M110 54.7589C110 85.0014 85.3757 66.2583 55 66.2583C24.6243 66.2583 0 85.0014 0 54.7589C0 24.5164 24.6243 0 55 0C85.3757 0 110 24.5164 110 54.7589Z" fill="#EBF4FF"/>
-                </svg> 
+                  <path d="M110 54.7589C110 85.0014 85.3757 66.2583 55 66.2583C24.6243 66.2583 0 85.0014 0 54.7589C0 24.5164 24.6243 0 55 0C85.3757 0 110 24.5164 110 54.7589Z" fill="#FFF3E8"/>
+                </svg>
               </div>
               <div class="content">
                 <h5>Web Design</h5>
-                <p>• User interface (UI) design<br>• User experience (UX) design<br>• Responsive and mobile-first design</p>
+                <p>User interface (UI) design<br>User experience (UX) design<br>Responsive and mobile-first design</p>
               </div>
             </div>
           </div>
@@ -461,12 +540,12 @@
               <div class="icon">
                 <i class="lni lni-lock"></i>
                 <svg width="110" height="72" viewBox="0 0 110 72" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M110 54.7589C110 85.0014 85.3757 66.2583 55 66.2583C24.6243 66.2583 0 85.0014 0 54.7589C0 24.5164 24.6243 0 55 0C85.3757 0 110 24.5164 110 54.7589Z" fill="#EBF4FF"/>
-                </svg> 
+                  <path d="M110 54.7589C110 85.0014 85.3757 66.2583 55 66.2583C24.6243 66.2583 0 85.0014 0 54.7589C0 24.5164 24.6243 0 55 0C85.3757 0 110 24.5164 110 54.7589Z" fill="#FFF3E8"/>
+                </svg>
               </div>
               <div class="content">
                 <h5>SaaS, Automation & Systems Advisory</h5>
-                <p>• Workflow automation<br>• CRM and SaaS implementation<br>• Business process digitization</p>
+                <p>Workflow automation<br>CRM and SaaS implementation<br>Business process digitization</p>
               </div>
             </div>
           </div>
@@ -475,12 +554,12 @@
               <div class="icon">
                 <i class="lni lni-code"></i>
                 <svg width="110" height="72" viewBox="0 0 110 72" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M110 54.7589C110 85.0014 85.3757 66.2583 55 66.2583C24.6243 66.2583 0 85.0014 0 54.7589C0 24.5164 24.6243 0 55 0C85.3757 0 110 24.5164 110 54.7589Z" fill="#EBF4FF"/>
-                </svg> 
+                  <path d="M110 54.7589C110 85.0014 85.3757 66.2583 55 66.2583C24.6243 66.2583 0 85.0014 0 54.7589C0 24.5164 24.6243 0 55 0C85.3757 0 110 24.5164 110 54.7589Z" fill="#FFF3E8"/>
+                </svg>
               </div>
               <div class="content">
                 <h5>Security & Compliance</h5>
-                <p>• Data encryption and protection<br>• Regulatory compliance<br>• Risk assessment and mitigation</p>
+                <p>Data encryption and protection<br>Regulatory compliance<br>Risk assessment and mitigation</p>
               </div>
             </div>
           </div>
@@ -556,7 +635,7 @@
             <div class="single-step wow fadeInUp" data-wow-delay=".6s">
               <div class="number">3</div>
               <h5>Execution & Oversight</h5>
-              <p>We lead and oversee execution to ensure strategic initiatives are implemented with precision, accountability, and discipline—driving measurable outcomes at every stage.</p>
+              <p>We lead and oversee execution to ensure strategic initiatives are implemented with precision, accountability, and disciplineâ€”driving measurable outcomes at every stage.</p>
             </div>
           </div>
           <div class="col-lg-3 col-md-6">
@@ -636,6 +715,20 @@
                       <li>Custom Web Applications</li>
                       <li>Workflow Automation</li>
                       <li>Scalable Cloud Architecture</li>
+                    </ul>
+                    <a href="#contact" class="button radius-30">Get Started</a>
+                  </div>
+                </div>
+                <div class="single-pricing-wrapper">
+                  <div class="single-pricing">
+                    <h6>Software Development</h6>
+                    <h4>Custom Software Solutions</h4>
+                    <h3>Custom</h3>
+                    <ul>
+                      <li>Full-Stack Development</li>
+                      <li>Backend Architecture & APIs</li>
+                      <li>Database Design & Optimization</li>
+                      <li>Quality Assurance & Testing</li>
                     </ul>
                     <a href="#contact" class="button radius-30">Get Started</a>
                   </div>
@@ -901,3 +994,5 @@
     </script>
   </body>
 </html>
+
+
